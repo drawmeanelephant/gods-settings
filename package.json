@@ -1,0 +1,24 @@
+{
+  "name": "gods-settings",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A retro celestial support desk where OpenUI turns prayers into settings panels.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node build.mjs && node server.mjs",
+    "test": "node build.mjs && node scripts/test.mjs"
+  },
+  "dependencies": {
+    "@openuidev/react-lang": "1.3.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.0"
+  }
+}
