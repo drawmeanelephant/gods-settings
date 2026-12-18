@@ -61,7 +61,7 @@ Before recording, test a real model with a fresh prayer on your machine. Keep th
 
 - **Track:** Playing with Fire (Wildcard)
 - **One-line description:** A retro celestial operating system where prayers arrive as support tickets and OpenUI generates the control panels used to answer them.
-- **Code link:** publish this directory as a public repository; keep .env private.
+- **Code link:** [github.com/drawmeanelephant/gods-settings](https://github.com/drawmeanelephant/gods-settings); keep .env private.
 - **Demo video:** about one minute, following the script above. Show the model generating a fresh panel live.
 - **Public post:** post the project link on X and tag `@openuidev`, or post on LinkedIn and tag OpenUI.
 - **Submission:** enter the project name, track, one-line description, code link and demo link at [Burn the Chat](https://www.burnthechat.com/) before entries close.
